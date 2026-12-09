@@ -1,0 +1,13 @@
+[Unit]
+Description=ATHLETIX FastAPI Backend Service
+After=network.target postgresql.service
+
+[Service]
+User=athletix
+WorkingDirectory=/opt/athletix/backend
+EnvironmentFile=/opt/athletix/backend/.env
+ExecStart=/opt/athletix/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 4
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

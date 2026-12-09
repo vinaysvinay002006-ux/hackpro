@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070D19;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply bg-navy-800/90 border border-slate-800/80 rounded-xl shadow-lg shadow-black/20;
+  }
+  .input-field {
+    @apply w-full rounded-lg bg-navy-900 border border-slate-700 px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:border-electric-500 focus:ring-1 focus:ring-electric-500 transition;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-electric-500 hover:bg-electric-600 text-white font-semibold px-4 py-2.5 text-sm transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-navy-700 hover:bg-slate-700 border border-slate-700 text-slate-100 font-medium px-4 py-2.5 text-sm transition disabled:opacity-50;
+  }
+  .btn-teal {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-tealaccent-500 hover:bg-tealaccent-600 text-slate-950 font-semibold px-4 py-2.5 text-sm transition disabled:opacity-50;
+  }
+}
